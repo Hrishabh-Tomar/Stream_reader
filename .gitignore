@@ -1,0 +1,4 @@
+bigfile.txt
+.venv/
+__pycache__/
+*.pyc
